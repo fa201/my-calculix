@@ -16,7 +16,7 @@ These are configuration files for CGX. In linux systems all files or folders sta
 The folder *dot_cgx_user* has a few macro to set isometric views of model. These macros are This folder needs to be copied in your home and rename as *.cgx_user*. The path to this folder needs to be updated in ".cgx" file since it shows the path of my home.
 
 ### .cgx file
-Commands in ".cgx" file are executed at CGX startup. Font sizes, display of elements, ruler and initial view are setp up. You can see the comments in the file to understand the customization.
+Commands in ".cgx" file are executed at CGX startup. Font sizes, display of elements, ruler and initial view are set up. You can see the comments in the file to understand the customization.
 I added 3 user commands displayed in the user menu. These commands are ".fbl" files stored in ".cgx_user" folder.
 I created additional colors to be used for showing sets. You can have a look with the following pictures.
 ![Custom colors with white background](./configuration/custom_color_white_bg.png)
@@ -51,7 +51,7 @@ HTML files linking to video tutorials for:
 
 ## CCX_examples_my_choice.ods
 LibreOffice spreadsheet with my choice of CCX examples from [Calculix](http://calculix.de/), mainly mechanical (contact, frequency, linear and non-linear). No CFD, no electromagnetics and no heat.
-Main features of exemples are stored to ease the search for examples based on topics.
+Main features of examples are stored to ease the search for examples based on topics.
 Feel free to add missing examples and to open an issue to share you examples.
 
 Other interesting materials can be found at [Calculix on Github](https://github.com/calculix)
